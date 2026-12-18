@@ -52,7 +52,7 @@ Meerut Institute of Technology, Meerut
 - SQL
 - Database Management
 
-### Data Analytics Skills
+### Data Analytics Skills(Currently Learning – Data Analytics)
 
 - **Python Libraries:** NumPy, Pandas
 - **Data Analysis:** Data Cleaning, Exploratory Data Analysis (EDA), Statistics, Feature Engineering
