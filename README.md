@@ -98,12 +98,21 @@ I practice coding problems to strengthen my programming and problem-solving skil
 ## 🚀 Projects
 
 ### 🏫 E-Clearance Certificate System
-<kbd>In Progress</kbd> | Team Project
+**In Progress | Team Project**
 
 - Working on a digital college clearance certificate management system.
+- Helps students manage the college clearance process digitally.
 - **Technologies:** Java, Spring Boot, MySQL
 - Collaborative project developed as part of a college team.
 
+### 👩‍🏫 Faculty Availability Management System
+**Project | Java Spring Boot Application**
+
+- Developed a web-based system to manage faculty availability and student appointment requests.
+- Students can view available faculty time slots and request appointments.
+- Faculty members can publish availability and approve or reject appointment requests.
+- Includes Student, Faculty and Admin dashboards.
+- **Technologies:** Java 21, Spring Boot, Spring Security, Spring MVC, Thymeleaf, Spring Data JPA, Hibernate, MySQL, HTML, CSS, Maven.
 
 
 
